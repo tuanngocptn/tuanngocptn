@@ -3,11 +3,11 @@
 [![Linkedin: tuanngocptn](https://img.shields.io/badge/-tuanngocptn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/tuanngocptn/)](https://www.linkedin.com/in/tuanngocptn/)
 [![GitHub tuanngocptn](https://img.shields.io/github/followers/tuanngocptn?label=follow&style=social)](https://github.com/tuanngocptn)
 
-<p>
-  <em>Technical owner at <a href="https://libertycarz.com/">Liberty Carz</a>.</em>
+<!-- <p> -->
+<!--   <em>Technical owner at <a href="https://libertycarz.com/">Liberty Carz</a>.</em> -->
 <!--   </br> -->
 <!--   <em>Technical leader at <a href="https://tesosoft.com/">Teso Soft</a>.</em> -->
-</p>
+<!-- </p> -->
 
 ### A little more about me...
 
