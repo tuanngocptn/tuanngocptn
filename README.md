@@ -7,7 +7,7 @@
 
 ### 🚀 About Me
 
-I’m a **Senior Backend Engineer** at **Born (Berlin)**—the team behind **Pengu**, an AI-powered virtual pet created to bring people together. Born just raised **$15M in Series A funding** to expand its social AI companion offerings. ([techcrunch.com](https://techcrunch.com/2025/09/10/born-maker-of-virtual-pet-pengu-raises-15m-to-launch-a-new-wave-of-social-ai-companions/))
+I’m a **Engineer** at **Born (Berlin)**—the team behind **Pengu**, an AI-powered virtual pet created to bring people together. Born just raised **$15M in Series A funding** to expand its social AI companion offerings. ([techcrunch.com](https://techcrunch.com/2025/09/10/born-maker-of-virtual-pet-pengu-raises-15m-to-launch-a-new-wave-of-social-ai-companions/))
 
 Born’s vision pushes beyond lonely, one-on-one chatbot models. Instead, it builds AI companions that foster shared experiences, deepen real-world connections, and grow over time.
 
