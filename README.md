@@ -1,4 +1,4 @@
-# Hi, I'm Nick Pham 👋
+# Hi, I'm Nick Pham 
 
 [![LinkedIn: tuanngocptn](https://img.shields.io/badge/-tuanngocptn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/tuanngocptn/)](https://www.linkedin.com/in/tuanngocptn/)  
 [![GitHub tuanngocptn](https://img.shields.io/github/followers/tuanngocptn?label=follow&style=social)](https://github.com/tuanngocptn)
